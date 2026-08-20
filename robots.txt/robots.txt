@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mannepallisravanthi3-web.github.io/sravanthi-portfolio/sitemap.xml
